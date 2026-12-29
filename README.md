@@ -4,6 +4,8 @@ Engordar pollos deja poco margen: la mayor parte del gasto es alimento, y cada d
 
 Está en producción. Lo que se ve aquí es la app real con una granja inventada, porque en la de verdad hay [datos que no son para enseñar](#mi-parte-y-el-código).
 
+También se puede [probar la demo](https://granja-demo-rd.vercel.app): es esta misma granja, no pide cuenta y lo que se anota ahí no sale del navegador.
+
 ## Un recorrido por la app
 
 ### El día se anota hablando
@@ -111,6 +113,6 @@ El coste es que nadie puede recuperarlo desde fuera: se lee en un aparato que ya
 
 ## Mi parte y el código
 
-Soy su único desarrollador: las cuentas de la granja, la interfaz, la sincronización y el servidor. Esta página no lleva la dirección de la app para que los datos de la granja sigan siendo de la granja; la puedo mostrar en una entrevista, con el código.
+Soy su único desarrollador: las cuentas de la granja, la interfaz, la sincronización y el servidor. Esta página enlaza la demo y no la app en uso, para que los datos de la granja sigan siendo de la granja. La de verdad la puedo mostrar en una entrevista, con el código.
 
 [Angelix Vásquez R.](https://github.com/AngelixVrobles), desarrollador full-stack en República Dominicana.
